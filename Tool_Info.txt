@@ -1,4 +1,3 @@
-ID,Name,Size,PurchasePrice,PurchaseDate
 1, Toolbox, Small, 35, 2026-06-01
 2, Chainsaw, Medium, 150, 2026-05-02
 3, Jackhammer, Medium, 300, 2026-07-04
