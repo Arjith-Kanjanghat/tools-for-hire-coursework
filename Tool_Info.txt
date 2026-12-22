@@ -1,6 +1,6 @@
-1, Toolbox, Small, 35, 2026-06-01
-2, Chainsaw, Medium, 150, 2026-05-02
-3, Jackhammer, Medium, 300, 2026-07-04
-4, Micro-Digger, Large, 2000, 2026-05-19
-5, Saw, Small, 200, 2026-09-21
-6, Woodchipper, Medium, 200, 2026-02-27
+ID,Name,Size,PurchasePrice,PurchaseDate
+1,Toolbox,Small,20,2026-08-01
+2,Bulldozer,Large,3000,2026-08-02
+3,Stump Grinder,Medium,1000,2026-08-03 
+
+
