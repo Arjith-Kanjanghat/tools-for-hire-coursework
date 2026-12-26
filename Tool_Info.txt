@@ -1,6 +1,6 @@
-1, Toolbox, Small, 35, 2026-06-01
-2, Chainsaw, Medium, 150, 2026-05-02
-3, Jackhammer, Medium, 300, 2026-07-04
-4, Micro-Digger, Large, 2000, 2026-05-19
-5, Saw, Small, 200, 2026-09-21
-6, Woodchipper, Medium, 200, 2026-02-27
+1000, Toolbox, Small, 35, 2026-06-01
+1001, Chainsaw, Medium, 150, 2026-05-02
+1002, Jackhammer, Medium, 300, 2026-07-04
+1003, Micro-Digger, Large, 2000, 2026-05-19
+1004, Saw, Small, 200, 2026-09-21
+1005, Woodchipper, Medium, 200, 2026-02-27
