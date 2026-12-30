@@ -51,9 +51,9 @@
 1050, setneedle-nose, Small, 103, 2026-05-26
 1051, pliersnut, Small, 176, 2026-04-27
 1052, offset, Medium, 80, 2026-06-03
-1053, screwdriveroileroscillating, Small, 42, 2026-09-26
+1053, screwdriver, Small, 42, 2026-09-26
 1054, multi-tool, Large, 127, 2026-09-23
-1055, Phillips, Large, 196, 2026-09-08
+1055, oscilator, Large, 196, 2026-09-08
 1056, screwdriver, Large, 196, 2026-12-09
 1057, pickaxe, Large, 132, 2026-03-02
 1058, pin, Small, 148, 2026-07-20
