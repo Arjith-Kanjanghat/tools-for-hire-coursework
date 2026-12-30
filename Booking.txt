@@ -1,5 +1,35 @@
-Painting, 2027-01-01, 12pm-2pm
-Gardening, 2027-08-01, 12pm-2pm
-Metalworking, 2027-15-01, 12pm-2pm
-Painting, 2027-22-01, 2pm-4pm
-Gardening, 2027-22-01, 4pm-6pm
+Brick-Laying I, 2026-01-01, 4pm-6pm
+Gardening I, 2026-01-01, 10am-12pm
+Tiling I, 2026-01-01, 2pm-4pm
+Painting&Decor I, 2026-01-01, 12pm-2pm
+Metal-Working I, 2026-01-01, 2pm-4pm
+Tiling II, 2026-01-01, 10am-12pm
+Metal-Working II, 2026-01-01, 10am-12pm
+Painting&Decor II, 2026-01-01, 4pm-6pm
+Wood-Working I, 2026-01-01, 12pm-2pm
+Metal-Working III, 2026-01-01, 12pm-2pm
+Fencing&Perimeters I, 2026-01-01, 4pm-6pm
+Tiling III, 2026-01-01, 4pm-6pm
+Fencing&Perimeters II, 2026-01-01, 4pm-6pm
+Wood-Working II, 2026-01-01, 10am-12pm
+Wood-Working III, 2026-01-01, 12pm-2pm
+Brick-Laying II, 2026-01-01, 10am-12pm
+Wood-Working IV, 2026-01-01, 10am-12pm
+Brick-Laying III, 2026-01-01, 10am-12pm
+Fencing&Perimeters III, 2026-01-01, 12pm-2pm
+Metal-Working IV, 2026-01-01, 2pm-4pm
+Wood-Working V, 2026-01-01, 2pm-4pm
+Brick-Laying IV, 2026-01-01, 4pm-6pm
+Brick-Laying V, 2026-01-01, 2pm-4pm
+Fencing&Perimeters IV, 2026-01-01, 12pm-2pm
+Tiling IV, 2026-01-01, 4pm-6pm
+Fencing&Perimeters V, 2026-01-01, 12pm-2pm
+Metal-Working V, 2026-01-01, 10am-12pm
+Painting&Decor III, 2026-01-01, 2pm-4pm
+Painting&Decor IV, 2026-01-01, 10am-12pm
+Gardening II, 2026-01-01, 10am-12pm
+Painting&Decor V, 2026-01-01, 2pm-4pm
+Fencing&Perimeters VI, 2026-01-01, 12pm-2pm
+Tiling V, 2026-01-01, 2pm-4pm
+Gardening III, 2026-01-01, 4pm-6pm
+Brick-Laying VI, 2026-01-01, 10am-12pm
