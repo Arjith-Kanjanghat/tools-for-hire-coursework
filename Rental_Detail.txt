@@ -1,36 +1,43 @@
-Ladder, 2
-Nailnail, 1
-Clamp, 3
-Pads, 3
-Saw, 5
-Pliers, 1
-Axe, 3
-Linechisel, 4
-Pitchfork, 2
-Glass, 4
-Pruning, 4
-Counter, 2
-Calipers, 3
-Sandpaper, 1
-Shovel, 2
-Knife, 2
-Plumb, 1
-Sawknee, 2
-Sharpener, 1
-Scrapers, 1
-Cord, 2
-Pincer, 1
-Keyhole, 2
-Level, 2
-Pickaxe, 1
-Hoe, 1
-Wrench, 1
-Hacksaw, 1
-Shearspry, 1
-Hammer, 2
-Lever, 2
-Plow, 2
-Anvil, 1
-Safety, 2
-Puttyknife, 1
-Glasses, 1
+Safety, 2, False
+Pickaxe, 2, False
+Linechisel, 3, False
+Cutters, 2, False
+Bitdrill, 2, False
+Counter, 1, False
+Lever, 2, False
+Pincer, 1, False
+Press, 2, False
+Impact, 1, False
+Axe, 2, False
+Glass, 1, False
+Sharpener, 2, False
+Pads, 2, False
+Clamp, 2, False
+Stapler, 3, False
+Scissors, 1, False
+Sickle, 3, False
+Pulley, 2, False
+And, 1, False
+Saw, 3, False
+Puttyknife, 2, False
+Pliersnut, 1, False
+Plumb, 1, False
+Gungrinder, 2, False
+Pliers, 2, False
+Multi-Tool, 1, False
+Scrapers, 2, False
+Wrench, 1, False
+Drill, 1, False
+Keyhole, 2, False
+Level, 1, False
+Anvil, 2, False
+Shearspry, 2, False
+Pitchfork, 2, False
+Jackhammer, 1, False
+Nailnail, 1, False
+Hacksaw, 1, False
+Pin, 1, False
+Hoe, 1, False
+Glasses, 1, False
+Hammer, 1, False
+Sandpaper, 1, False
